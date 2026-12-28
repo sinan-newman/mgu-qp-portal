@@ -1,5 +1,42 @@
 [
   {
+    "id": "crawl_1798461513",
+    "timestamp": "2026-12-28T12:38:33.234844+00:00",
+    "timestamp_local": "28 Dec 2026, 06:08 PM IST",
+    "trigger_type": "automatic",
+    "status": "success",
+    "total_exams_checked": 12,
+    "new_files_added": 2,
+    "new_qps_added": 1,
+    "new_schemes_added": 1,
+    "new_courses_added": 1,
+    "summary": "2 new files added (1 QPs, 1 Schemes)",
+    "new_items": [
+      {
+        "exam_id": "37",
+        "semester": 1,
+        "course_code": "MG1SDCAAT100",
+        "qp_code": "26901188",
+        "title": "Fundamentals Of Accounting",
+        "file_type": "SCHEME",
+        "label": "SCHEME",
+        "filename": "DOC-CR37SE10851NO22446.pdf",
+        "url": "https://cdn.jsdelivr.net/gh/sinan-newman/mgu-qp-storage@main/pdf/DOC-CR37SE10851NO22446.pdf"
+      },
+      {
+        "exam_id": "37",
+        "semester": 1,
+        "course_code": "MG1SDCBFT100",
+        "qp_code": "26901288",
+        "title": "Introduction To Fashion Business",
+        "file_type": "QP",
+        "label": "QP",
+        "filename": "DOC-CR37SE10867NO22447.pdf",
+        "url": "https://cdn.jsdelivr.net/gh/sinan-newman/mgu-qp-storage@main/pdf/DOC-CR37SE10867NO22447.pdf"
+      }
+    ]
+  },
+  {
     "id": "crawl_1798429493",
     "timestamp": "2026-12-28T03:44:53.176912+00:00",
     "timestamp_local": "28 Dec 2026, 09:14 AM IST",
@@ -17573,32 +17610,6 @@
         "label": "&NBSP SCHEME",
         "filename": "DOC-CR35SE10195NO20966.pdf",
         "url": "https://cdn.jsdelivr.net/gh/sinan-newman/mgu-qp-storage@main/pdf/DOC-CR35SE10195NO20966.pdf"
-      }
-    ]
-  },
-  {
-    "id": "crawl_1793226423",
-    "timestamp": "2026-10-28T22:27:03.363408+00:00",
-    "timestamp_local": "29 Oct 2026, 03:57 AM IST",
-    "trigger_type": "automatic",
-    "status": "success",
-    "total_exams_checked": 10,
-    "new_files_added": 1,
-    "new_qps_added": 1,
-    "new_schemes_added": 0,
-    "new_courses_added": 1,
-    "summary": "1 new files added (1 QPs, 0 Schemes)",
-    "new_items": [
-      {
-        "exam_id": "35",
-        "semester": 5,
-        "course_code": "",
-        "qp_code": "",
-        "title": "Community Nutrition",
-        "file_type": "QP",
-        "label": "&NBSP QP",
-        "filename": "DOC-CR35SE10244NO20882.pdf",
-        "url": "https://cdn.jsdelivr.net/gh/sinan-newman/mgu-qp-storage@main/pdf/DOC-CR35SE10244NO20882.pdf"
       }
     ]
   }
